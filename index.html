@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instint Restaurant | Cuina de Producte</title>
+    <style>
+        /* VARIABLES I FONTS */
+        :root {
+            --bg: #f9f7f2;
+            --text: #1a1a1a;
+            --accent: #4a5d4e; 
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Georgia', serif;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+        }
+
+        /* NAVEGACIÓ */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background-color: var(--bg);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070&auto=format&fit=crop') center/cover;
+            color: var(--white);
+            margin: 0 1rem;
+            border-radius: 4px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        /* BOTÓ DE CONTACTE */
+        .btn-trucar {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 35px;
+            background-color: var(--text);
+            color: var(--white);
+            text-decoration: none;
+            font-family: 'Georgia', serif;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            border: 1px solid var(--text);
+            cursor: pointer;
+        }
+
+        .btn-trucar:hover {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* SECCIONS DE CONTINGUT */
+        .container {
+            max-width: 1000px;
+            margin: 6rem auto;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .card {
+            padding: 2rem;
+            border-bottom: 1px solid #ddd;
+            transition: 0.3s;
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* RESSENYA AESTHETIC */
+        .quote-section {
+            background-color: var(--white);
+            padding: 5rem 2rem;
+            margin: 4rem 0;
+            text-align: center;
+        }
+
+        .quote-text {
+            font-size: 1.8rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto 1.5rem;
+            color: #444;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 4rem 5%;
+            background-color: #f0ede6;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            font-size: 0.85rem;
+        }
+
+        .footer-column h4 {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            footer { flex-direction: column; text-align: center; }
+            .hero { height: 70vh; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Instint</div>
+        <div style="font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase;">
+            Granollers • Barcelona
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Instint</h1>
+        <p class="serif">Cuina de producte i essència transparent</p>
+        <a href="tel:635524235" class="btn-trucar">TRUCAR PER RESERVAR</a>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">L'art de la simplicitat.</h2>
+            <p style="max-width: 600px; margin: 0 auto; color: #555;">
+                Situats al carrer Príncep de Viana, 25, oferim una experiència gastronòmica on el producte és el protagonista absolut.
+            </p>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3 class="serif">Producte Brut</h3>
+                    <p>Treballem amb matèria primera de proximitat, respectant els cicles de la terra.</p>
+                </div>
+                <div class="card">
+                    <h3 class="serif">El Cap i Pota</h3>
+                    <p>La nostra especialitat. Una recepta amb memòria, cuinada a foc lent.</p>
+                </div>
+                <div class="card">
+                    <h3 class="serif">Cuina Oberta</h3>
+                    <p>Sense barreres. Mira com preparem cada plat amb honestedat i rigor.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <p class="quote-text serif">"Molt bon restaurant. Cap i pota espectacular, producte increïble."</p>
+            <p>— Marc Larios, <span style="opacity: 0.6;">Local Guide</span></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-column">
+            <h4>Ubicació</h4>
+            <p>Carrer Príncep de Viana, 25<br>08401 Granollers, Barcelona</p>
+        </div>
+        <div class="footer-column">
+            <h4>Horari</h4>
+            <p>Dinar: 13:00 — 16:00<br>Sopar: 20:30 — Tancament</p>
+        </div>
+        <div class="footer-column">
+            <h4>Contacte</h4>
+            <p>T. 635 52 42 35</p>
+            <p>Instagram: @instint_restaurant</p>
+        </div>
+    </footer>
+
+</body>
+</html>
